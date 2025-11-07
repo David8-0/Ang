@@ -1,0 +1,12 @@
+<p>att-directives works!</p>
+<div>
+    <div [ngClass]="divClassName()">
+        Div one
+    </div>
+    <div>
+        <button (click)="setBgClass('bg-green')">Green</button>
+        <button (click)="setBgClass('bg-red')">Red</button>
+    </div>
+
+    <p [appHighlight]="color">Highlited text</p>
+</div>

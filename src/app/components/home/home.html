@@ -1,0 +1,8 @@
+<p>Mu num in parent {{myNum()}}</p>
+<app-child [tada]="strin()" [(twoWay)]="myNum" (out)="getOutValue($event)"></app-child>
+<div>
+    <button class="btn btn-primary" (click)="updateStrin()" >update strin</button>
+</div>
+<!-- <app-wraper>
+    <h3>Test wraper</h3>
+</app-wraper> -->

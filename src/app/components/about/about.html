@@ -1,0 +1,6 @@
+<p>about works!</p>
+@if (userState.user(); as user) {
+  <p>ID: {{ user.id }} — Name: {{ user.name }}</p>
+} @else {
+  <p>No user logged in</p>
+}

@@ -1,0 +1,96 @@
+<div class="register-container">
+  <div class="register-card">
+    <div class="register-header">
+      <h1 class="register-title">Create Account</h1>
+      <p class="register-subtitle">Fill in your information to get started</p>
+    </div>
+
+    <form [formGroup]="registerForm" (ngSubmit)="onSubmit()" class="register-form">
+      <!-- Personal Information Section -->
+      <div class="form-section">
+        <h2 class="section-title">Personal Information</h2>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="first-name" class="form-label">First Name</label>
+            <input 
+              id="first-name" 
+              type="text" 
+              formControlName="firstName"
+              class="form-input"
+              placeholder="Enter your first name"
+            />
+          </div>
+          <div class="form-group">
+            <label for="last-name" class="form-label">Last Name</label>
+            <input 
+              id="last-name" 
+              type="text" 
+              formControlName="lastName"
+              class="form-input"
+              placeholder="Enter your last name"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Address Section -->
+      <div class="form-section" formGroupName="address">
+        <h2 class="section-title">Address Information</h2>
+        <div class="form-group">
+          <label for="street" class="form-label">Street Address</label>
+          <input 
+            id="street" 
+            type="text" 
+            formControlName="street"
+            class="form-input"
+            placeholder="Enter street address"
+          />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="city" class="form-label">City</label>
+            <input 
+              id="city" 
+              type="text" 
+              formControlName="city"
+              class="form-input"
+              placeholder="Enter city"
+            />
+          </div>
+          <div class="form-group">
+            <label for="state" class="form-label">State</label>
+            <input 
+              id="state" 
+              type="text" 
+              formControlName="state"
+              class="form-input"
+              placeholder="Enter state"
+            />
+          </div>
+          <div class="form-group">
+            <label for="zip" class="form-label">Zip Code</label>
+            <input 
+              id="zip" 
+              type="text" 
+              formControlName="zip"
+              class="form-input"
+              placeholder="Enter zip code"
+            />
+          </div>
+        </div>
+      </div>
+      
+      <div class="form-actions">
+        <button
+          type="submit"
+          class="submit-button"
+        >
+          <span>Create Account</span>
+          <svg class="button-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+          </svg>
+        </button>
+      </div>
+    </form>
+  </div>
+</div>

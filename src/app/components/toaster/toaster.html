@@ -1,0 +1,18 @@
+@if(toaster) {
+  <div 
+    class="toaster-container"
+    [class]="'toaster-' + toaster.type"
+    [class.toaster-closing]="isClosing()">
+    <div class="toaster-content">
+      <span class="toaster-icon">{{ getIcon(toaster.type) }}</span>
+      <span class="toaster-message">{{ toaster.message }}</span>
+      <button 
+        class="toaster-close" 
+        (click)="close()"
+        aria-label="Close">
+        ×
+      </button>
+    </div>
+  </div>
+}
+
